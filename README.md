@@ -23,3 +23,4 @@ The Atlas shell supports basic workspace and file commands, plus memory inspecti
 - `memory` to show recent actions
 - `memory search <text>` to find matching history entries
 # Atlas-Seed
+# Atlas-Seed
